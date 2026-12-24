@@ -72,6 +72,7 @@ Thank you for visiting my academic website. I invite you to explore the [publica
 # News
 <ul style="width: auto; height: 300px; overflow: auto">
   <li>12/2026: A poster was presented at NeurIPS Attrib, Long Paper Track.</li>
+  <li>12/2026: Han was named among the Great Reviewers by Assoc. Comput. Linguist.</li>
   <li>11/2026: Han completed nine reviews for Annu. Conf. Nations Am. Chapter Assoc. Comput. Linguist.</li>
   <li>10/2026: Han was named among the World's Top 2% Scientists by Stanford & Elsevier.</li>
   <li>10/2026: A poster was presented at EMNLP GroundLM, Short Paper Track.</li>
