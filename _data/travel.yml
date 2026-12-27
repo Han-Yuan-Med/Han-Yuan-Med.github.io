@@ -1,29 +1,37 @@
 # Travel photos, displayed in this order. Keep your original image paths.
 # Edit destination and city for each photo. Unknown cities can be left empty.
 
-- destination: Huka Falls
-  image: /files/travel/river.jpg
-  city: 'Taupo, New Zealand'
+- destination: 长白山
+  image: /files/travel/changbai.jpg
+  city: '白山市, 中国'
 
-- destination: Greifensee
-  image: /files/travel/lake.jpg
-  city: 'Riedikon, Switzerland'
+- destination: 黑龙江
+  image: /files/travel/heilongjiang.jpg
+  city: '漠河, 中国'
 
-- destination: Jungfrau
-  image: /files/travel/earth_end.jpg
-  city: 'Interlaken, Switzerland'
+- destination: 青城山
+  image: /files/travel/dujiangyan.jpg
+  city: '都江堰, 中国'
 
-- destination: Ijen Volcano
-  image: /files/travel/blue_fire.jpg
-  city: 'Banyuwangi, Indonesia'
-
-- destination: Komuroyama
-  image: /files/travel/matcha.jpg
-  city: 'Izu, Japan'
+- destination: Kigali Convention Centre
+  image: /files/travel/Kigali Convention Centre.jpg
+  city: 'Kigali, Rwanda'
 
 - destination: Kilimanjaro
   image: /files/travel/kilimanjaro.jpg
   city: 'Arusha, Tanzania'
+
+- destination: Chestnut Hill Reservation
+  image: /files/travel/chestnut.jpg
+  city: 'Boston, United States'
+
+- destination: The Parthenon
+  image: /files/travel/Nashville.jpg
+  city: 'Nashville, United States'
+
+- destination: Huka Falls
+  image: /files/travel/river.jpg
+  city: 'Taupo, New Zealand'
 
 - destination: Hutt Lagoon
   image: /files/travel/pink_lake.jpg
@@ -33,6 +41,62 @@
   image: /files/travel/barren.jpg
   city: 'Perth, Australia'
 
+- destination: Rinjani
+  image: /files/travel/rinjani.jpg
+  city: 'Lombok, Indonesia'
+
+- destination: Ijen Volcano
+  image: /files/travel/blue_fire.jpg
+  city: 'Banyuwangi, Indonesia'
+
+- destination: Aurora
+  image: /files/travel/aurora.jpg
+  city: 'Tromso, Norway'
+
+- destination: Hyde Park 
+  image: /files/travel/Hyde Park.jpg
+  city: 'London, United Kingdom'
+
+- destination: Milan Cathedral
+  image: /files/travel/Milan Cathedral.jpg
+  city: 'Milan, Italy'
+
+- destination: Trevi Fountain
+  image: /files/travel/Trevi Fountain.jpg
+  city: 'Rome, Italy'
+
+- destination: Eiffel Tower
+  image: /files/travel/Eiffel Tower.jpg
+  city: 'Paris, France'
+
+- destination: Cologne Cathedral
+  image: /files/travel/Cologne Cathedral.jpg
+  city: 'Cologne, Germany'
+
+- destination: Greifensee
+  image: /files/travel/lake.jpg
+  city: 'Riedikon, Switzerland'
+
+- destination: Jungfrau
+  image: /files/travel/earth_end.jpg
+  city: 'Interlaken, Switzerland'
+
 - destination: Reynisfjara Beach
   image: /files/travel/waves.jpg
   city: 'Reykjavik, Iceland'
+
+- destination: Sanctuary of Truth
+  image: /files/travel/Sanctuary of Truth.jpg
+  city: 'Pattaya, Thailand'
+
+- destination: Tokyo Tower
+  image: /files/travel/Tokyo Tower.jpg
+  city: 'Tokyo, Japan'
+
+- destination: Komuroyama
+  image: /files/travel/matcha.jpg
+  city: 'Izu, Japan'
+
+- destination: Sheikh Zayed Mosque
+  image: /files/travel/Sheikh Zayed Mosque.jpg
+  city: 'Abu Dhabi, United Arab Emirates'
