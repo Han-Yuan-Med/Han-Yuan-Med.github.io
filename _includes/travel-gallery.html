@@ -1,0 +1,18 @@
+{% if site.data.travel.size > 0 %}
+<div class="travel-gallery" aria-label="Travel photographs">
+  {% for photo in site.data.travel %}
+    <figure class="travel-photo">
+      <a class="travel-photo__image" href="{{ photo.image | relative_url | escape }}" aria-label="View full photograph: {{ photo.destination | escape }}">
+        <img src="{{ photo.image | relative_url | escape }}" alt="{{ photo.alt | default: photo.destination | escape }}" loading="lazy" decoding="async" onerror="this.hidden=true;this.parentElement.classList.add('travel-photo__unavailable')">
+        <span class="travel-photo__fallback">Photo unavailable</span>
+      </a>
+      <figcaption class="travel-photo__details">
+        <h2>{{ photo.destination | escape }}</h2>
+        {% if photo.city and photo.city != '' %}<p class="travel-photo__location">{{ photo.city | escape }}</p>{% endif %}
+      </figcaption>
+    </figure>
+  {% endfor %}
+</div>
+{% else %}
+<p class="travel-empty">More photographs will be added here.</p>
+{% endif %}

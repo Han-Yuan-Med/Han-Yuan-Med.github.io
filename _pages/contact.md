@@ -11,6 +11,3 @@ Contact information is below, including email and various web services.  This i
 * Google Scholar: [author:han-yuan](https://scholar.google.com/citations?user=MKjp730AAAAJ&hl=zh-CN)
 * ResearchGate: [Han-Yuan-6](https://www.researchgate.net/profile/Han-Yuan-6)
 * Web of Science: [IZE-8404-2023](https://www.webofscience.com/wos/author/record/47887976)
-
-# Visitor Map
-<a href='https://clustrmaps.com/site/1bvol'  title='Visit tracker'><img src='//clustrmaps.com/map_v2.png?cl=080808&w=900&t=n&d=Fdoa_8lYghMRtvjcjmYyKs5Dgo1ULEX2F94UDV-wtrc&co=ffffff&ct=ffffff'/></a>

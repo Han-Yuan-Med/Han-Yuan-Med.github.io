@@ -1,0 +1,58 @@
+# Travel photos, displayed in this order. Keep your original image paths.
+# Edit destination and city for each photo. Unknown cities can be left empty.
+
+- destination: Clear river
+  image: /files/travel/river.jpg
+  city: ''
+
+- destination: Sapphire lake
+  image: /files/travel/lake.jpg
+  city: ''
+
+- destination: Blue fire
+  image: /files/travel/blue_fire.jpg
+  city: ''
+
+- destination: Matcha pudding
+  image: /files/travel/matcha.jpg
+  city: ''
+
+- destination: Volcano
+  image: /files/travel/volcano.jpg
+  city: ''
+
+- destination: Glacier
+  image: /files/travel/glacier.jpg
+  city: ''
+
+- destination: Mount Kilimanjaro
+  image: /files/travel/kilimanjaro.jpg
+  city: ''
+
+- destination: End of the continent
+  image: /files/travel/earth_end.jpg
+  city: ''
+
+- destination: Pink lake
+  image: /files/travel/pink_lake.jpg
+  city: ''
+
+- destination: Barren saline land
+  image: /files/travel/barren.jpg
+  city: ''
+
+- destination: Black sand beach
+  image: /files/travel/black_beach.jpg
+  city: ''
+
+- destination: Crashing waves
+  image: /files/travel/waves.jpg
+  city: ''
+
+- destination: Aurora
+  image: /files/travel/aurora.jpg
+  city: ''
+
+- destination: Aurora across the sky
+  image: /files/travel/aurora_dancing.jpg
+  city: ''

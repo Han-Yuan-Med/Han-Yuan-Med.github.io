@@ -1,0 +1,17 @@
+---
+layout: default
+---
+
+<main id="main" role="main">
+  <article class="page travel-page">
+    <div class="page__inner-wrap">
+      <header>
+        <h1 class="page__title">{{ page.title | escape }}</h1>
+      </header>
+      <section class="page__content">
+        {{ content }}
+        {% include travel-gallery.html %}
+      </section>
+    </div>
+  </article>
+</main>

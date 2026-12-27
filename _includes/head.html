@@ -18,4 +18,13 @@
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
 
+<link rel="stylesheet" href="{{ base_path }}/assets/css/modern.css">
+<script>
+  (function () {
+    try {
+      var theme = localStorage.getItem('han-academic-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  }());
+</script>
 <meta http-equiv="cleartype" content="on">
