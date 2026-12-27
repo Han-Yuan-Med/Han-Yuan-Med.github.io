@@ -3,44 +3,36 @@
 
 - destination: Huka Falls
   image: /files/travel/river.jpg
-  city: 'Taupo'
+  city: 'Taupo, New Zealand'
 
-- destination: Sapphire lake
+- destination: Greifensee
   image: /files/travel/lake.jpg
-  city: ''
-
-- destination: Ijen Volcano
-  image: /files/travel/blue_fire.jpg
-  city: 'Banyuwangi'
-
-- destination: Komuroyama
-  image: /files/travel/matcha.jpg
-  city: 'Izu'
-
-- destination: Kilimanjaro
-  image: /files/travel/kilimanjaro.jpg
-  city: 'Arusha'
+  city: 'Riedikon, Switzerland'
 
 - destination: Jungfrau
   image: /files/travel/earth_end.jpg
-  city: 'Interlaken'
+  city: 'Interlaken, Switzerland'
+
+- destination: Ijen Volcano
+  image: /files/travel/blue_fire.jpg
+  city: 'Banyuwangi, Indonesia'
+
+- destination: Komuroyama
+  image: /files/travel/matcha.jpg
+  city: 'Izu, Japan'
+
+- destination: Kilimanjaro
+  image: /files/travel/kilimanjaro.jpg
+  city: 'Arusha, Tanzania'
 
 - destination: Hutt Lagoon
   image: /files/travel/pink_lake.jpg
-  city: 'Perth'
+  city: 'Perth, Australia'
 
 - destination: Kalbarri
   image: /files/travel/barren.jpg
-  city: 'Perth'
+  city: 'Perth, Australia'
 
 - destination: Reynisfjara Beach
   image: /files/travel/waves.jpg
-  city: 'Reykjavik'
-
-- destination: Aurora
-  image: /files/travel/aurora.jpg
-  city: 'Reykjavik'
-
-- destination: Glacier
-  image: /files/travel/glacier.jpg
-  city: 'Reykjavik'
+  city: 'Reykjavik, Iceland'
