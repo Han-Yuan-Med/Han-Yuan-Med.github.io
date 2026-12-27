@@ -1,58 +1,46 @@
 # Travel photos, displayed in this order. Keep your original image paths.
 # Edit destination and city for each photo. Unknown cities can be left empty.
 
-- destination: Clear river
+- destination: Huka Falls
   image: /files/travel/river.jpg
-  city: ''
+  city: 'Taupo'
 
 - destination: Sapphire lake
   image: /files/travel/lake.jpg
   city: ''
 
-- destination: Blue fire
+- destination: Ijen Volcano
   image: /files/travel/blue_fire.jpg
-  city: ''
+  city: 'Banyuwangi'
 
-- destination: Matcha pudding
+- destination: Komuroyama
   image: /files/travel/matcha.jpg
-  city: ''
+  city: 'Izu'
 
-- destination: Volcano
-  image: /files/travel/volcano.jpg
-  city: ''
-
-- destination: Glacier
-  image: /files/travel/glacier.jpg
-  city: ''
-
-- destination: Mount Kilimanjaro
+- destination: Kilimanjaro
   image: /files/travel/kilimanjaro.jpg
-  city: ''
+  city: 'Arusha'
 
-- destination: End of the continent
+- destination: Jungfrau
   image: /files/travel/earth_end.jpg
-  city: ''
+  city: 'Interlaken'
 
-- destination: Pink lake
+- destination: Hutt Lagoon
   image: /files/travel/pink_lake.jpg
-  city: ''
+  city: 'Perth'
 
-- destination: Barren saline land
+- destination: Kalbarri
   image: /files/travel/barren.jpg
-  city: ''
+  city: 'Perth'
 
-- destination: Black sand beach
-  image: /files/travel/black_beach.jpg
-  city: ''
-
-- destination: Crashing waves
+- destination: Reynisfjara Beach
   image: /files/travel/waves.jpg
-  city: ''
+  city: 'Reykjavik'
 
 - destination: Aurora
   image: /files/travel/aurora.jpg
-  city: ''
+  city: 'Reykjavik'
 
-- destination: Aurora across the sky
-  image: /files/travel/aurora_dancing.jpg
-  city: ''
+- destination: Glacier
+  image: /files/travel/glacier.jpg
+  city: 'Reykjavik'
