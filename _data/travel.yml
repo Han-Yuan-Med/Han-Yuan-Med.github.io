@@ -9,21 +9,13 @@
   image: /files/travel/长城.jpg
   city: 'Beijing, China'
 
-- destination: 广州塔
-  image: /files/travel/广州塔.jpg
-  city: 'Guangzhou, China'
-
 - destination: 黑龙江
   image: /files/travel/heilongjiang.jpg
   city: 'Mohe, China'
 
-- destination: 华润大厦
-  image: /files/travel/华润大厦.jpg
-  city: 'Shenzhen, China'
-
-- destination: 津湾广场
-  image: /files/travel/津湾广场.jpg
-  city: 'Tianjin, China'
+- destination: 西湖
+  image: /files/travel/西湖.jpg
+  city: 'Hangzhou, China'
 
 - destination: 青城山
   image: /files/travel/dujiangyan.jpg
@@ -33,9 +25,17 @@
   image: /files/travel/燕雀湖.jpg
   city: 'Nanjing, China'
 
-- destination: 西湖
-  image: /files/travel/西湖.jpg
-  city: 'Hangzhou, China'
+- destination: 广州塔
+  image: /files/travel/广州塔.jpg
+  city: 'Guangzhou, China'
+
+- destination: 华润大厦
+  image: /files/travel/华润大厦.jpg
+  city: 'Shenzhen, China'
+
+- destination: 津湾广场
+  image: /files/travel/津湾广场.jpg
+  city: 'Tianjin, China'
 
 - destination: 东方水城
   image: /files/travel/东方水城.jpg
@@ -45,13 +45,13 @@
   image: /files/travel/圣索菲亚大教堂.jpg
   city: 'Harbin, China'
 
-- destination: Mlima Kilimanjaro
-  image: /files/travel/kilimanjaro.jpg
-  city: 'Arusha, Tanzania'
-
 - destination: Kigali Convention Centre
   image: /files/travel/Kigali Convention Centre.jpg
   city: 'Kigali, Rwanda'
+
+- destination: Mlima Kilimanjaro
+  image: /files/travel/kilimanjaro.jpg
+  city: 'Arusha, Tanzania'
 
 - destination: Chestnut Hill Reservation
   image: /files/travel/chestnut.jpg
@@ -97,13 +97,13 @@
   image: /files/travel/aurora.jpg
   city: 'Tromso, Norway'
 
-- destination: Calton Hill
-  image: /files/travel/Calton Hill.jpg
-  city: 'Edinburgh, United Kingdom'
-
 - destination: Hyde Park
   image: /files/travel/Hyde Park.jpg
   city: 'London, United Kingdom'
+
+- destination: Calton Hill
+  image: /files/travel/Calton Hill.jpg
+  city: 'Edinburgh, United Kingdom'
 
 - destination: Greifensee
   image: /files/travel/lake.jpg
@@ -121,13 +121,13 @@
   image: /files/travel/earth_end.jpg
   city: 'Interlaken, Switzerland'
 
-- destination: Spuerkeessgebai
-  image: /files/travel/Spuerkeessgebai.jpg
-  city: 'Luxembourg City, Luxembourg'
-
 - destination: Reynisfjara
   image: /files/travel/waves.jpg
   city: 'Reykjavik, Iceland'
+
+- destination: Spuerkeessgebai
+  image: /files/travel/Spuerkeessgebai.jpg
+  city: 'Luxembourg City, Luxembourg'
 
 - destination: Holmen
   image: /files/travel/Holmen.jpg
