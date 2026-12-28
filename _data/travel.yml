@@ -3,35 +3,75 @@
 
 - destination: 长白山
   image: /files/travel/changbai.jpg
-  city: '白山市, 中国'
+  city: 'Baishan, China'
+
+- destination: 长城
+  image: /files/travel/长城.jpg
+  city: 'Beijing, China'
+
+- destination: 广州塔
+  image: /files/travel/广州塔.jpg
+  city: 'Guangzhou, China'
 
 - destination: 黑龙江
   image: /files/travel/heilongjiang.jpg
-  city: '漠河, 中国'
+  city: 'Mohe, China'
+
+- destination: 华润大厦
+  image: /files/travel/华润大厦.jpg
+  city: 'Shenzhen, China'
+
+- destination: 津湾广场
+  image: /files/travel/津湾广场.jpg
+  city: 'Tianjin, China'
 
 - destination: 青城山
   image: /files/travel/dujiangyan.jpg
-  city: '都江堰, 中国'
+  city: 'Dujiangyan, China'
+
+- destination: 燕雀湖
+  image: /files/travel/燕雀湖.jpg
+  city: 'Nanjing, China'
+
+- destination: 西湖
+  image: /files/travel/西湖.jpg
+  city: 'Hangzhou, China'
+
+- destination: 东方水城
+  image: /files/travel/东方水城.jpg
+  city: 'Dalian, China'
+
+- destination: 圣索菲亚大教堂
+  image: /files/travel/圣索菲亚大教堂.jpg
+  city: 'Harbin, China'
+
+- destination: Mlima Kilimanjaro
+  image: /files/travel/kilimanjaro.jpg
+  city: 'Arusha, Tanzania'
 
 - destination: Kigali Convention Centre
   image: /files/travel/Kigali Convention Centre.jpg
   city: 'Kigali, Rwanda'
 
-- destination: Kilimanjaro
-  image: /files/travel/kilimanjaro.jpg
-  city: 'Arusha, Tanzania'
-
 - destination: Chestnut Hill Reservation
   image: /files/travel/chestnut.jpg
   city: 'Boston, United States'
+
+- destination: Duke Gardens
+  image: /files/travel/Duke Gardens.jpg
+  city: 'Durham, United States'
+
+- destination: Empire State Building
+  image: /files/travel/Empire State Building.jpg
+  city: 'New York City, United States'
 
 - destination: The Parthenon
   image: /files/travel/Nashville.jpg
   city: 'Nashville, United States'
 
-- destination: Huka Falls
-  image: /files/travel/river.jpg
-  city: 'Taupo, New Zealand'
+- destination: Maria Island
+  image: /files/travel/Maria Island.jpg
+  city: 'Tasmania, Australia'
 
 - destination: Hutt Lagoon
   image: /files/travel/pink_lake.jpg
@@ -41,62 +81,118 @@
   image: /files/travel/barren.jpg
   city: 'Perth, Australia'
 
-- destination: Rinjani
-  image: /files/travel/rinjani.jpg
-  city: 'Lombok, Indonesia'
+- destination: Huka Falls
+  image: /files/travel/river.jpg
+  city: 'Taupo, New Zealand'
 
-- destination: Ijen Volcano
-  image: /files/travel/blue_fire.jpg
-  city: 'Banyuwangi, Indonesia'
+- destination: Mount Eden
+  image: /files/travel/Mount Eden.jpg
+  city: 'Auckland, New Zealand'
+
+- destination: Wailoaloa Beach
+  image: /files/travel/Wailoaloa Beach.jpg
+  city: 'Nadi, Fiji'
 
 - destination: Aurora
   image: /files/travel/aurora.jpg
   city: 'Tromso, Norway'
 
-- destination: Hyde Park 
+- destination: Calton Hill
+  image: /files/travel/Calton Hill.jpg
+  city: 'Edinburgh, United Kingdom'
+
+- destination: Hyde Park
   image: /files/travel/Hyde Park.jpg
   city: 'London, United Kingdom'
 
-- destination: Milan Cathedral
-  image: /files/travel/Milan Cathedral.jpg
-  city: 'Milan, Italy'
-
-- destination: Trevi Fountain
-  image: /files/travel/Trevi Fountain.jpg
-  city: 'Rome, Italy'
-
-- destination: Eiffel Tower
-  image: /files/travel/Eiffel Tower.jpg
-  city: 'Paris, France'
-
-- destination: Cologne Cathedral
-  image: /files/travel/Cologne Cathedral.jpg
-  city: 'Cologne, Germany'
-
 - destination: Greifensee
   image: /files/travel/lake.jpg
-  city: 'Riedikon, Switzerland'
+  city: 'Zurich, Switzerland'
+
+- destination: Jet d'eau
+  image: "/files/travel/Jet d'Eau.jpg"
+  city: 'Geneva, Switzerland'
+
+- destination: Kapellbrücke
+  image: /files/travel/Kapellbrücke.jpg
+  city: 'Lucerne, Switzerland'
 
 - destination: Jungfrau
   image: /files/travel/earth_end.jpg
   city: 'Interlaken, Switzerland'
 
-- destination: Reynisfjara Beach
+- destination: Spuerkeessgebai
+  image: /files/travel/Spuerkeessgebai.jpg
+  city: 'Luxembourg City, Luxembourg'
+
+- destination: Reynisfjara
   image: /files/travel/waves.jpg
   city: 'Reykjavik, Iceland'
 
-- destination: Sanctuary of Truth
+- destination: Holmen
+  image: /files/travel/Holmen.jpg
+  city: 'Copenhagen, Denmark'
+
+- destination: Tour Eiffel
+  image: /files/travel/Eiffel Tower.jpg
+  city: 'Paris, France'
+
+- destination: Kölner Dom
+  image: /files/travel/Cologne Cathedral.jpg
+  city: 'Cologne, Germany'
+
+- destination: WDR Landesstudio
+  image: /files/travel/WDR Landesstudio.jpg
+  city: 'Düsseldorf, Germany'
+
+- destination: Duomo di Milano
+  image: /files/travel/Milan Cathedral.jpg
+  city: 'Milan, Italy'
+
+- destination: Fontana di Trevi
+  image: /files/travel/Trevi Fountain.jpg
+  city: 'Rome, Italy'
+
+- destination: Zaanse Schans
+  image: /files/travel/Zaanse Schans.jpg
+  city: 'Zaandam, Netherlands'
+
+- destination: ปราสาทสัจธรรม
   image: /files/travel/Sanctuary of Truth.jpg
   city: 'Pattaya, Thailand'
 
-- destination: Tokyo Tower
-  image: /files/travel/Tokyo Tower.jpg
-  city: 'Tokyo, Japan'
+- destination: برج خليفة
+  image: /files/travel/Burj Khalifa.jpg
+  city: 'Dubai, United Arab Emirates'
 
-- destination: Komuroyama
+- destination: جامع الشيخ زايد الكبير
+  image: /files/travel/Sheikh Zayed Mosque.jpg
+  city: 'Abu Dhabi, United Arab Emirates'
+
+- destination: سوق واقف
+  image: /files/travel/Souq Waqif.jpg
+  city: 'Doha, Qatar'
+
+- destination: Masjid Sultan Omar Ali Saifuddien
+  image: /files/travel/Omar Ali Saifuddien Mosque.jpg
+  city: 'Bandar Seri Begawan, Brunei'
+
+- destination: Gunung Ijen
+  image: /files/travel/blue_fire.jpg
+  city: 'Banyuwangi, Indonesia'
+
+- destination: Gunung Rinjani
+  image: /files/travel/rinjani.jpg
+  city: 'Lombok, Indonesia'
+
+- destination: Sky Bridge
+  image: /files/travel/Sky Bridge.jpg
+  city: 'Langkawi, Malaysia'
+
+- destination: 大室山
   image: /files/travel/matcha.jpg
   city: 'Izu, Japan'
 
-- destination: Sheikh Zayed Mosque
-  image: /files/travel/Sheikh Zayed Mosque.jpg
-  city: 'Abu Dhabi, United Arab Emirates'
+- destination: 東京タワー
+  image: /files/travel/Tokyo Tower.jpg
+  city: 'Tokyo, Japan'

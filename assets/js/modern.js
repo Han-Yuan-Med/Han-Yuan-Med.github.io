@@ -80,14 +80,48 @@
     var records = entries.map(function (entry) {
       var original = entry.textContent;
       var year = original.match(/\((\d{4})\)/);
-      var node = entry.firstChild;
-      // Style only an ordinary citation text node. Leave links and other markup untouched.
+      // Transform conventional Markdown citations into title-first entries.
+      // Keep the original Markdown, author order, journal wording and links intact.
+      // Unrecognized or more complex citations remain in their original form.
+      var citation = entry.children.length === 1 && entry.firstElementChild.tagName === 'P' ? entry.firstElementChild : entry;
+      var node = citation.firstChild;
       if (node && node.nodeType === 3) {
-        var parts = node.nodeValue.match(/^([\s\S]*?\(\d{4}\)\.\s*)([\s\S]+)$/);
-        if (parts) {
-          entry.insertBefore(el('span','pub-authors',parts[1]),node);
-          entry.insertBefore(el('span','pub-title',parts[2]),node);
-          entry.removeChild(node);
+        var parts = node.nodeValue.match(/^\s*([\s\S]*?)\s*\((\d{4})\)\.\s*([\s\S]+)$/);
+        var venue = Array.from(citation.children).find(function (child) { return child.tagName === 'EM'; });
+        var resources = Array.from(citation.children).filter(function (child) { return child.tagName === 'A'; });
+        var simple = Array.from(citation.childNodes).slice(1).every(function (child) {
+          return child.nodeType === 3 ? /^[\s.,();]*$/.test(child.nodeValue) : child === venue || resources.indexOf(child) !== -1;
+        });
+        if (parts && simple) {
+          var titleText = parts[3].trim();
+          if (!venue && resources.length) titleText = titleText.replace(/\s*\(\s*$/, '');
+          titleText = titleText.replace(/\.$/, '');
+          var title = el('div','pub-title',titleText);
+          var authors = el('div','pub-authors');
+          var authorText = parts[1].trim();
+          var ownName = /\bYuan,\s*H\.(?:\u262f[\uFE0E\uFE0F]?)?/g;
+          var match, offset = 0;
+          while ((match = ownName.exec(authorText))) {
+            authors.appendChild(document.createTextNode(authorText.slice(offset, match.index)));
+            authors.appendChild(el('strong','pub-own-name',match[0]));
+            offset = ownName.lastIndex;
+          }
+          authors.appendChild(document.createTextNode(authorText.slice(offset)));
+          var meta = el('div','pub-meta');
+          var bibliographic = el('span','pub-venue-year');
+          if (venue) {
+            bibliographic.appendChild(venue);
+            bibliographic.appendChild(document.createTextNode(', '));
+          }
+          bibliographic.appendChild(el('span','pub-year',parts[2]));
+          meta.appendChild(bibliographic);
+          if (resources.length) {
+            var resourceList = el('span','pub-resources');
+            resources.forEach(function (link) { resourceList.appendChild(link); });
+            meta.appendChild(resourceList);
+          }
+          entry.replaceChildren(title,authors,meta);
+          entry.classList.add('pub-formatted');
         }
       }
       return {node:entry, text:original.toLowerCase(), year:year ? year[1] : ''};

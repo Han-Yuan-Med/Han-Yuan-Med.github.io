@@ -1,27 +1,22 @@
-# Han's Academic Page — quiet academic edition
+# Han Yuan — Academic website
+
+GitHub Pages / Jekyll source for https://han-yuan-med.github.io/.
 
 ## Deploy
-Extract the ZIP into the root of the existing GitHub Pages repository. Preserve or restore the contents of `files/` from your backup. Commit and push to the branch already used by GitHub Pages. No new packages, build commands, or services are needed.
 
-## Update the website
-- Biography, academic training, professional services, and news: `_pages/about.md`.
-- Publications: `_pages/publications.md` (existing Markdown structure; search, year, and area options update automatically).
-- Contact: `_pages/contact.md`.
-- Site settings and profile: `_config.yml` (unchanged).
-- Header navigation: `_data/navigation.yml`.
-- Design: `assets/css/modern.css`.
+Copy the contents of this directory to the root of the existing repository. Keep the existing `.git` directory and restore your original `files/` directory, including all PDF files and `files/travel/` photographs. Preserve exact filenames (including case and spaces). Commit and push to the branch selected in GitHub Settings → Pages. The repository uses the existing Jekyll setup; no npm build is required for the supplied assets.
 
-## Update the Travel page
-The gallery is at `/travel/`. Its introduction is in `_pages/travel.md` and its photograph list is in `_data/travel.yml`. Restore your original fourteen photographs to their existing paths in `files/travel/`. The gallery always generates image URLs from those paths. If a file cannot be loaded, it displays a neutral unavailable message instead of a broken image. Click any photograph to open the original full-size file.
+## Update content
 
-To add a new photo, upload it to `files/travel/`, then append one entry to `_data/travel.yml`:
+- About, education, services and news: `_pages/about.md`.
+- Publications: `_pages/publications.md`; existing individual detail pages remain in `_publications/`.
+- Travel introduction: `_pages/travel.md`; edit destination, city and image path in `_data/travel.yml`.
+- Upload images and papers into `files/` at their original paths.
+- Profile and contact links: `_config.yml`; profile photo and panda logo are in `images/`.
+- Navigation: `_data/navigation.yml`; About is built into `_includes/masthead.html`.
+- Theme styling and behavior: `assets/css/modern.css`, `assets/js/modern.js`.
+- Footer: `_includes/footer.html`; the copyright year updates on each Jekyll build.
 
-```yaml
-- destination: My favorite destination
-  image: /files/travel/my-photo.jpg
-  city: "City, Country"
-```
+The About profile stays visible; Publications has no profile sidebar. The Contact page and template sitemap page have been removed. The machine-readable sitemap plugin is retained for search indexing.
 
-Only the destination and city are displayed. Unknown cities can be left blank; edit the existing descriptive destination names to the actual place names as needed. Optional `alt` provides a more descriptive accessible image label. The gallery follows the YAML entry order. The original travel links in the biography are unchanged.
-
-The header uses your original panda image `images/android-chrome-192x192.png`. The profile photo remains `images/Han.png`.
+The original theme license is retained in `LICENSE`.

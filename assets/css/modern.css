@@ -117,12 +117,23 @@ img, video, iframe, embed { max-width: 100%; }
 .site-home .page__content > ul[style*="overflow"] > li { border: 0; padding: 4px 0; font-size: 14px; line-height: 1.65; margin: 0; overflow-wrap: anywhere; }
 /* Publications: conventional bibliography with unobtrusive search and selectors. */
 .site-publications .archive > h1:not(.page__title) { margin: 38px 0 17px; font-size: 27px; color: var(--ink); padding: 0; border: 0; }
-.site-publications .archive > ul { padding: 0; margin: 0 0 24px; list-style: none; display: grid; grid-template-columns: minmax(0,1fr); gap: 21px; }
-.site-publications .archive > ul > li { margin: 0; padding: 0; border: 0; background: none; font-size: 14px; line-height: 1.7; min-width: 0; overflow-wrap: anywhere; }
-.pub-authors { display: block; font-size: 13px; font-weight: 400; color: var(--muted); line-height: 1.55; margin-bottom: 3px; }
-.pub-title { font-weight: 650; color: var(--ink); font-size: 16px; line-height: 1.55; }
-.site-publications .archive > ul > li em { color: var(--muted); }
+/* A compact, title-first academic bibliography; separation by whitespace only. */
+.site-publications .archive > ul { padding: 0; margin: 0 0 24px; list-style: none; display: grid; grid-template-columns: minmax(0,1fr); gap: 23px; }
+.site-publications .archive > ul > li { margin: 0; padding: 0; border: 0; background: none; font-size: 14px; line-height: 1.65; min-width: 0; overflow-wrap: anywhere; }
+.site-publications .archive > ul > li .pub-title { display: block; font: 600 17px/1.45 var(--sans); color: var(--ink); margin: 0 0 4px; letter-spacing: -.012em; }
+.pub-authors { display: block; font: 400 13.5px/1.55 var(--sans); color: var(--muted); margin: 0 0 2px; }
+.pub-own-name { font-weight: 700; color: var(--ink); }
+.pub-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 16px; color: var(--muted); font: 400 13.5px/1.55 var(--sans); }
+.pub-venue-year { min-width: 0; }
+.pub-year { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pub-resources { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 3px 12px; }
+.site-publications .archive > ul > li em { color: var(--muted); font-weight: 400; }
 .site-publications .archive > ul > li a { font-size: 13px; font-weight: 550; color: var(--accent); background: none; padding: 0; margin: 0; text-decoration: underline; }
+@media (max-width: 600px) {
+  .site-publications .archive > ul { gap: 20px; }
+  .site-publications .archive > ul > li .pub-title { font-size: 16px; }
+  .pub-meta { gap: 3px 12px; }
+}
 .publication-tools { margin: 0 0 22px; padding: 17px 18px 14px; background: var(--green-soft); border: 0; border-radius: 6px; }
 .publication-tools label { color: var(--muted); font-weight: 600; font-size: 12px; margin: 0 0 6px; display: block; }
 .publication-fields { display: grid; grid-template-columns: minmax(0,1fr) minmax(85px,108px) minmax(0,1fr); gap: 12px; }
@@ -152,8 +163,6 @@ img, video, iframe, embed { max-width: 100%; }
 .travel-photo__details .travel-photo__location { color: var(--accent); font-weight: 560; }
 .travel-empty { background: var(--blue-soft); padding: 20px; border-radius: 6px; }
 /* Other pages and footer. */
-.site-contact .page__content > ul { background: var(--green-soft); padding: 16px 22px 16px 40px; border-radius: 6px; }
-.site-contact .page__content > ul > li { margin: 4px 0; font-size: 15px; }
 .archive .list__item { padding: 0; }
 .archive .archive__item { border: 0; padding: 12px 0; }
 .archive .archive__item-title { margin: 0 0 8px; font-family: var(--sans); font-size: 19px; }
@@ -162,8 +171,6 @@ img, video, iframe, embed { max-width: 100%; }
 .page__footer footer { max-width: var(--max-width); padding: 22px 30px 26px; margin: 0 auto; font-size: 13px; }
 .page__footer a, .page__footer a:visited, .page__footer .fas, .page__footer .fab, .page__footer .far { color: var(--muted); }
 .page__footer a:hover { color: var(--accent); }
-.page__footer-follow { margin: 8px 0 6px; }
-.page__footer-follow li { text-transform: none; font-family: var(--sans); font-size: 12px; }
 .page__footer-copyright { font: 400 12px/1.6 var(--sans); }
 @media (max-width: 1000px) {
   #main { grid-template-columns: minmax(0,200px) minmax(0,1fr); gap: 32px; padding: 30px 22px 48px; }
